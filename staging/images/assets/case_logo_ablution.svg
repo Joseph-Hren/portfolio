@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1004px" height="1004px" viewBox="0 0 1004 1004" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 55 (78076) - https://sketchapp.com -->
+    <title>Group 2</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <radialGradient cx="74.6498381%" cy="36.3032246%" fx="74.6498381%" fy="36.3032246%" r="70.774227%" gradientTransform="translate(0.746498,0.363032),rotate(140.440754),scale(1.000000,1.100384),translate(-0.746498,-0.363032)" id="radialGradient-1">
+            <stop stop-color="#D7C6E1" offset="0%"></stop>
+            <stop stop-color="#849BC8" offset="46.3233742%"></stop>
+            <stop stop-color="#0A6490" offset="100%"></stop>
+        </radialGradient>
+    </defs>
+    <g id="Base" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Artboard" transform="translate(-1270.000000, -44.000000)">
+            <g id="Group-2" transform="translate(1270.000000, 44.000000)">
+                <circle id="Oval-Copy" fill="url(#radialGradient-1)" cx="502" cy="502" r="502"></circle>
+                <g id="Group-Copy" transform="translate(502.000000, 502.000000) scale(-1, 1) translate(-502.000000, -502.000000) translate(125.000000, 254.000000)" fill-opacity="0.6">
+                    <path d="M314.225975,-68 L564,438.739927 C489.237641,513.605973 411.582749,554.908241 331.035324,562.646729 C250.487899,570.385218 163.142791,544.93511 69,486.296405 L314.225975,-68 Z" id="Triangle-Copy-2" fill="#0A6490" transform="translate(316.500000, 248.000000) rotate(-270.000000) translate(-316.500000, -248.000000) "></path>
+                    <path d="M435.225975,-68 L685,438.739927 C610.237641,513.605973 532.582749,554.908241 452.035324,562.646729 C371.487899,570.385218 284.142791,544.93511 190,486.296405 L435.225975,-68 Z" id="Triangle-Copy-3" fill="#900A3A" transform="translate(437.500000, 248.000000) scale(-1, 1) rotate(-270.000000) translate(-437.500000, -248.000000) "></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

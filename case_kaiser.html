@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="keywords" content="kaiser permanente, medical claims, healthcare ux, billing, patient experience, product design, claude code, ai-assisted design, joseph hren, joseph r hren" >
+  <meta name="description" content="Case study: Kaiser Permanente Medical Claims Experience — redesigning healthcare billing for patient comprehension, rebuilt in 2026 using an AI-assisted design workflow." />
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/jrhren.css">
+  <link rel="stylesheet" href="css/case.css">
+  <title>Kaiser Permanente Case Study :: Joseph R. Hren :: Design</title>
+
+  <style>
+    .case_spacer_lg { height: 64px; }
+    .case_spacer_md { height: 40px; }
+    .case_spacer_sm { height: 24px; }
+
+    .hero_img { width: 100%; height: auto; max-height: 420px; object-fit: cover; }
+    @media (max-width: 991px) { .hero_img { max-height: 320px; } }
+    @media (max-width: 575px) { .hero_img { max-height: 220px; } }
+
+    img.image, img.c_img { display:block; width:100%; height:auto; }
+
+    .type_main_title { margin-top: 2.75rem; margin-bottom: 2.25rem; }
+
+    .ai_callout {
+      background-color: #2A3947;
+      border-left: 4px solid #7BA6CD;
+      padding: 20px 24px;
+      margin-top: 24px;
+      margin-bottom: 24px;
+      border-radius: 4px;
+    }
+    .ai_callout_label {
+      font-family: "type-bold";
+      letter-spacing: .1em;
+      font-size: .75em;
+      color: #7BA6CD;
+      margin-bottom: 8px;
+    }
+    .ai_callout_text {
+      color: #C2D3E3;
+      font-size: .9em;
+      line-height: 1.7em;
+    }
+
+    .live_link_bar {
+      background-color: #304E5A;
+      padding: 20px 24px;
+      border-radius: 6px;
+      margin-top: 32px;
+      margin-bottom: 8px;
+    }
+    .live_link_bar a {
+      color: #EBDA98;
+      letter-spacing: .06em;
+      font-family: "type-bold";
+      font-size: .85em;
+    }
+    .live_link_bar a:hover { color: #96B3B7; }
+  </style>
+</head>
+
+<body>
+
+  <section> <!-- MENU -->
+    <nav class="navbar navbar-expand-md fixed-top menu reg2">
+      <div class="container">
+
+        <a class="navbar-brand nav-item nav-link home_logo" href="index.html#home_top">
+          <div style="width:42px; position: relative;float:left;">
+            <img src="images/assets/menu_logo.png" style="margin-bottom:-16px;margin-top:-13px;margin-left:-6px;width:132%" />
+          </div>
+          <div class="small slate_light" style="letter-spacing:.07em;position: relative;float:left;padding-top:4px;padding-left:14px;">JOSEPH R. HREN</div>
+        </a>
+
+        <button class="navbar-toggler navbar-dark btn btn-outline-secondary slate" type="button" data-toggle="collapse" data-target="#hamburger">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse navbar-dark" id="hamburger">
+          <div class="navbar-nav ml-auto">
+            <a href="#kaiser_cases" class="nav-item nav-link active scroll">UX CASE STUDIES</a>
+            <a href="index.html#home_portfolio" class="nav-item nav-link scroll">VISUAL DESIGN</a>
+            <a href="index.html#home_about" class="nav-item nav-link scroll">ABOUT</a>
+            <a href="#kaiser_footer" class="nav-item nav-link scroll">CONTACT</a>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </section> <!-- END MENU -->
+
+  <!-- HERO -->
+  <section id="kaiser_hero"><a name="kaiser_hero"></a>
+    <div class="container">
+
+      <div class="row align-items-center" style="height:100vh;">
+        <div class="col">
+          <div class="row justify-content-center text-center">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-11 col-xl-10">
+              <img src="kaiser/kaiser_brand.png" class="journey_top_logo fade1" />
+            </div>
+            <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6">
+              <img src="kaiser/kp-view-card.png" class="image fade2 shadow2"/>
+            </div><div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6">
+              <img src="kaiser/kp-view-overlay1.png" class="image fade2 shadow2"/>
+            </div>
+
+            <h1 class="type_case_hero2">KAISER PERMANENTE &bull; REDESIGNING THE MEDICAL CLAIMS EXPERIENCE FOR PATIENT UNDERSTANDING</h1>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="text-center fade3" style="margin-top:-74px;">
+          <a href="#kaiser_intro" class="scroll">
+            <img src="images/assets/hero_arrow.svg" style="width:80%" class="svg_cntr arrow2"/>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- END HERO -->
+
+  <!-- INTRO -->
+  <div id="kaiser_intro"><a name="kaiser_intro"></a></div>
+
+  <section class="body3 py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">KAISER PERMANENTE CASE STUDY</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-around mb-5 pb-5">
+
+        <div class="col-11 col-sm-12 col-md-5 col-lg-4">
+          <a data-toggle="modal" href="#modal_kaiser_view_detail">
+            <img src="kaiser/kp-view-detail.png" class="image mt-4 c_img" alt="Redesigned claims card detail" />
+          </a>
+          <div class="small slate_light mt-2">
+            A closer look at the redesigned claim card: two badge slots, amount owed, service date, and care received — all before clicking anything.
+          </div>
+        </div>
+
+        <div class="col-11 col-sm-12 col-md-7 col-lg-8">
+
+          <h1 class="type_case_head">PROJECT BRIEF</h1>
+          <p class="text-justify">
+            I joined Kaiser Permanente to redesign the member-facing medical claims experience across web and mobile, with a focus on making billing information comprehensible to patients navigating complex insurance coverage.
+          </p>
+
+          <p class="text-justify">
+            Kaiser had the data. The problem was that it wasn't being surfaced in ways patients could understand. Members receiving bills after a hospital visit had no reliable way to understand what they were being charged, why the number was what it was, or what to do next. The result was predictable: confusion, anxiety, and a high volume of support calls from people who weren't disputing their bills — they just didn't understand them.
+          </p>
+
+          <div class="ai_callout">
+            <div class="ai_callout_label">&#11835; A NOTE ON THIS CASE STUDY</div>
+            <div class="ai_callout_text">
+              This case study documents two phases of work. The original redesign was completed in 2020–2021. In 2026, I returned to it — using an AI-assisted workflow to generate a fully functional, responsive HTML prototype via Claude Code and Figma MCP. The design thinking is from 2020. The execution reflects how I work today.<br /><br />
+              <a href="https://joseph-hren.github.io/KaiserPermanente/" target="_blank" style="color:#EBDA98; font-family:'type-bold'; letter-spacing:.06em; font-size:.85em;">&#9654;&nbsp; VIEW LIVE DESKTOP PROTOTYPE</a> &nbsp;&nbsp;&nbsp;
+              <a href="https://joseph-hren.github.io/KaiserPermanente/mobile-preview" target="_blank" style="color:#EBDA98; font-family:'type-bold'; letter-spacing:.06em; font-size:.85em;">&#9654;&nbsp; VIEW MOBILE PROTOTYPE</a>
+            </div>
+          </div>
+
+          <h1 class="type_case_head text-uppercase mt-4">WHY THIS PROJECT MATTERS</h1>
+          <p class="text-justify">
+            Medical billing is one of the most anxiety-producing experiences in American life. The language is opaque, the numbers are large, and the stakes are personal. Most insured members have a reasonable assumption: if they have insurance, it pays for their care. Deductibles, plan phases, copays, coinsurance — these are concepts that feel like fine print until a bill arrives.
+          </p>
+          <p class="text-justify">
+            A well-designed claims experience doesn't just reduce support calls. It reduces fear. It gives people agency over something that otherwise feels completely out of their control.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- RESEARCH & DISCOVERY -->
+  <section class="body2 py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">RESEARCH & DISCOVERY</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-between mt-4">
+
+        <div class="col-11 col-sm-12 col-lg-6 col-xl-6">
+
+          <h1 class="type_case_head text-uppercase">Listening to members</h1>
+          <p class="text-justify">
+            Research involved listening sessions on member support calls and review of claims-related call volume data. What emerged was a clear and consistent pattern: the gap between members who understood their claims and those who didn't wasn't about education level or financial sophistication. It was about whether the interface had ever explained anything to them.
+          </p>
+          <p class="text-justify">
+            Members who understood insurance — who knew what a deductible was, what a plan phase meant, what copay versus coinsurance meant — navigated the existing experience adequately. Everyone else was lost. And the existing design made no attempt to bridge that gap. It surfaced transaction codes, remark descriptions, and clinical terminology without translation.
+          </p>
+
+          <h1 class="type_case_head text-uppercase">The real question members were asking</h1>
+          <p class="text-justify">
+            One member calling in had just lost a family member and couldn't understand why she owed anything on his final claim as the account holder. The system gave her numbers. It gave her nothing else.
+          </p>
+          <p class="text-justify">
+            That research anchored every design decision that followed. The question wasn't "how do we display claim data?" It was "how do we help someone understand what happened to them financially after a medical visit?"
+          </p>
+
+          <h1 class="type_case_head text-uppercase">The existing experience</h1>
+          <p class="text-justify">
+            The prior claims interface showed members a table of line items — procedure codes, charge amounts, and remark descriptions — with no plain-language interpretation. Codes like "[24] Pmt adjusted, charges covered under capitation agreement / managed care plan" appeared without explanation. Members saw numbers but not meaning. The experience assumed insurance literacy that most members didn't have and didn't need to have.
+          </p>
+
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5 col-xl-5">
+
+          <a data-toggle="modal" href="#modal_kaiser_before">
+            <img src="kaiser/claims-before.png" class="image c_img mt-4" alt="Existing claims table with procedure codes" />
+          </a>
+          <div class="small slate_light mt-2">
+            The existing experience: a data table of procedure codes, remark descriptions, and amounts — built for administrators, not patients.
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KEY DESIGN DECISIONS -->
+  <section class="body3 py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">KEY DESIGN DECISIONS</div>
+        </div>
+      </div>
+
+      <!-- 1) Claims List -->
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">1) A claims list built for scanning, not hunting</h1>
+          <p class="text-justify">
+            The redesigned claims list surfaces the information members need before they click anything: service date, what care was received, status, and what they owe. Status badges — Pending, Approved, Denied, Needs Payment, Payment Resolved — are visually distinct and placed consistently so members can scan the list and understand the state of each claim at a glance.
+          </p>
+          <p class="text-justify">
+            The badge system uses two slots: a primary status badge on the left indicating the insurance decision, and a secondary financial badge on the right indicating whether action is required. A card with no secondary badge means nothing is owed. The two slots together answer both questions — what happened, and what do I need to do — without requiring a click.
+          </p>
+          <p class="text-justify">
+            The list is available in both card view and table view, toggled by the member. Card view surfaces more context per claim. Table view enables faster scanning across a longer claims history. Both views open the same claim detail overlay.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_kaiser_view_card">
+            <img src="kaiser/kp-view-card.png" class="image c_img mt-4" alt="Claims list card view — desktop" />
+          </a>
+          <div class="small slate_light mt-2">
+            Card view: status, amount owed, service date, and care received — all visible before clicking anything.
+          </div>
+          <a data-toggle="modal" href="#modal_kaiser_figma_badge">
+            <img src="kaiser/kp-figma-component-badge.png" class="image c_img mt-4" alt="Figma component system — badges and card states" />
+          </a>
+          <div class="small slate_light mt-2">
+            The badge component system: five states across two slots, built in Figma.
+          </div>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <!-- 2) Figma component system -->
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">2) Building the component system in Figma</h1>
+          <p class="text-justify">
+            Every element visible in the claims list is a properly constructed Figma component — not a collection of static frames. Each badge variant is built with auto layout, named layers, and design tokens applied to every fill, stroke, and text style. The claim card is a parent component with nested badge instances, allowing any card in the design to be updated by swapping a badge variant from the properties panel rather than editing individual layers.
+          </p>
+          <p class="text-justify">
+            The card component exposes its nested properties — badge state, financial badge state, your share amount, service date, care received text — so that any instance can be configured from the right panel without double-clicking into the component structure. This is the difference between a design system that scales and a collection of frames that has to be manually maintained.
+          </p>
+          <p class="text-justify">
+            Naming conventions follow a consistent slash-separated hierarchy throughout the file — badge/pending, badge/approved, badge/denied, card/default, card/hover, card/selected — so that Claude Code, when reading the file via Figma MCP, can navigate the component structure accurately and generate code that references the right component at the right state rather than approximating from a screenshot.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_kaiser_figma_card">
+            <img src="kaiser/kp-figma-component-card.png" class="image c_img mt-4" alt="Figma card component with nested instances and exposed properties" />
+          </a>
+          <div class="small slate_light mt-2">
+            The claim card component in Figma: nested badge instances, exposed properties, and auto layout — configured from the right panel without entering the component.
+          </div>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <!-- 3) List view -->
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">3) Table view — for members who prefer density</h1>
+          <p class="text-justify">
+            The original experience was table-only. Rather than abandoning the table entirely, the redesign preserves it as an option for members who prefer scanning a dense list — power users, those tracking a specific claim, anyone who finds cards too spacious.
+          </p>
+          <p class="text-justify">
+            The redesigned table replaces procedure codes and remark descriptions with plain-language care descriptions, and applies the same badge system as the card view. Both primary and secondary badges appear inline within each row, so status is immediately scannable regardless of which view the member prefers.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_kaiser_view_list">
+            <img src="kaiser/kp-view-list.png" class="image c_img mt-4" alt="Claims table view — desktop" />
+          </a>
+          <div class="small slate_light mt-2">
+            Table view: the same badge system applied to a scannable row format, for members who prefer density.
+          </div>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <!-- 4) Overlay -->
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">4) Claim detail — context without navigation</h1>
+          <p class="text-justify">
+            Rather than navigating members away to a full detail page, the design surfaces claim detail in an overlay — accessible directly from the list without losing context. At this level, the overlay shows the services included in the claim, each with the member's share clearly labeled, and the ability to expand any line item for a full cost breakdown.
+          </p>
+          <p class="text-justify">
+            The overlay leads with the most urgent information: claim number, status, service date, provider, and the member's total share — large and unambiguous. When a balance is due, the "View and pay your bill" button appears immediately adjacent to the amount. The action lives where the motivation is.
+          </p>
+          <p class="text-justify">
+            Reframing cost as savings rather than debt was a deliberate tone decision. A member who understands that their $30 copay comes after Kaiser absorbed $155 of a $185 charge has a fundamentally different relationship with that bill. The design makes that visible — every time, for every claim.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_kaiser_view_overlay1">
+            <img src="kaiser/kp-view-overlay1.png" class="image c_img mt-4" alt="Claim detail overlay — approved claim with services expanded" />
+          </a>
+          <div class="small slate_light mt-2">
+            Claim detail overlay: services expanded, full cost breakdown visible, deductible progress in context.
+          </div>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <!-- 5) Denied overlay -->
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">5) Denied claims — transparency about what happened and why</h1>
+          <p class="text-justify">
+            Denied claims require a different tone. The member needs to understand not just what they owe, but why the claim was refused and what they can do about it. The overlay surfaces a plain-language denial reason for each affected service, the appeal window (180 days), and a direct link to the appeal process.
+          </p>
+          <p class="text-justify">
+            The "Why do you owe what you owe?" section adapts its language to the claim's status — for denied claims, it explains the denial reason specifically rather than defaulting to the generic deductible explanation. The design responds to context rather than showing the same template regardless of what happened.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_kaiser_view_overlay2">
+            <img src="kaiser/kp-view-overlay2.png" class="image c_img mt-4" alt="Claim detail overlay — denied claim" />
+          </a>
+          <div class="small slate_light mt-2">
+            Denied claim overlay: plain-language denial reason, appeal window, and the deductible context that explains the member's financial responsibility.
+          </div>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <!-- 5) Mobile -->
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">6) Mobile — the same information, not less</h1>
+          <p class="text-justify">
+            The mobile experience collapses the four-column card grid to a single column, with the same card component and the same badge system. No information is removed. The recent claims activity section collapses to a single carousel card. The list view is not available on mobile — card view is the default and the only option, which simplifies the experience for the context in which mobile users most commonly encounter it: checking on a specific claim after receiving a notification.
+          </p>
+          <p class="text-justify">
+            The overlay adapts to the mobile viewport with the same content hierarchy as desktop — claim number and status at top, amount and pay button immediately below, services expandable, deductible progress at the bottom. The information architecture doesn't change; only the layout does.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_kaiser_view_mobile">
+            <img src="kaiser/kp-view-mobile.png" class="image c_img mt-4" alt="Claims list — mobile view" />
+          </a>
+          <div class="small slate_light mt-2">
+            Mobile card view: single column, same badge system, same information hierarchy as desktop.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW I BUILT IT -->
+  <section class="body2 py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">HOW I BUILT IT IN 2026</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-between mt-4">
+
+        <div class="col-11 col-sm-12 col-lg-6 col-xl-6">
+
+          <h1 class="type_case_head text-uppercase">From Figma to working prototype via Claude Code</h1>
+          <p class="text-justify">
+            Returning to this project in 2026, I rebuilt the entire design system from scratch in Figma — proper design tokens, a two-layer primitive and semantic token architecture, auto layout components with named layers and variants, and a component set covering every badge state and card configuration.
+          </p>
+          <p class="text-justify">
+            I then used Claude Code with Figma MCP to read the design file directly and generate a fully functional HTML prototype. The Figma MCP connection gives Claude Code access to the actual design data — component names, token values, layer structure, spacing — rather than just a screenshot. The code it generates references your real token names, not approximated hex values.
+          </p>
+
+          <h1 class="type_case_head text-uppercase mt-4">CLAUDE.md — briefing the AI before it builds</h1>
+          <p class="text-justify">
+            Before writing a single line of code, I created a CLAUDE.md file in the project directory — a plain-language briefing document that Claude Code reads at the start of every session. It defines the file structure (HTML for markup, CSS for styles, data.js for content arrays, app.js for behavior), the exact color tokens, typography specifications, component dimensions, badge logic rules, and which SVG assets are available in the assets folder.
+          </p>
+          <p class="text-justify">
+            This single file prevented most of the iteration cost that would otherwise come from Claude Code guessing at design intent. When Claude Code knows the rules before it starts, it builds to spec rather than building its best approximation and waiting for corrections.
+          </p>
+
+          <h1 class="type_case_head text-uppercase mt-4">What the AI workflow taught me</h1>
+          <p class="text-justify">
+            The highest-value moments in the build were not when Claude Code got things right automatically — they were when I identified what it got wrong and corrected it precisely. The badge SVG icons, the deductible progress bar segmentation, the overlay centering on mobile — these required specific, directed prompting that came from understanding both the design intent and the constraints of the implementation.
+          </p>
+          <p class="text-justify">
+            AI-assisted prototyping compresses the time between design decision and testable artifact. But the judgment about what the artifact should be, and whether it succeeded, remained entirely human.
+          </p>
+
+          <div class="live_link_bar">
+            <div class="row align-items-center">
+              <div class="col-12 col-md-6 mb-2 mb-md-0">
+                <a href="https://joseph-hren.github.io/KaiserPermanente/" target="_blank">&#9654;&nbsp; VIEW LIVE PROTOTYPE</a>
+              </div>
+              <div class="col-12 col-md-6">
+                <a href="https://github.com/Joseph-Hren/KaiserPermanente" target="_blank">&#9654;&nbsp; VIEW SOURCE ON GITHUB</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5 col-xl-5">
+
+          <a data-toggle="modal" href="#modal_kaiser_cc_claudemd">
+            <img src="kaiser/kp-claude-mdfile.png" class="image c_img mt-4" alt="Claude Code reading the CLAUDE.md briefing file" />
+          </a>
+          <div class="small slate_light mt-2">
+            Claude Code summarizing the CLAUDE.md briefing — confirming it understands the project rules before building anything.
+          </div>
+
+          <a data-toggle="modal" href="#modal_kaiser_cc_figma">
+            <img src="kaiser/kp-claude-figmamcp.png" class="image c_img mt-4" alt="Claude Code reading the Figma design file via MCP" />
+          </a>
+          <div class="small slate_light mt-2">
+            Claude Code reading the Figma file via MCP — extracting component structure, token values, and layout data directly from the design file.
+          </div>
+
+          <a data-toggle="modal" href="#modal_kaiser_cc_fixes">
+            <img src="kaiser/kp-claude-fixes.png" class="image c_img mt-4" alt="Claude Code making targeted corrections based on designer direction" />
+          </a>
+          <div class="small slate_light mt-2">
+            Directing Claude Code to make targeted corrections — identifying what the AI got wrong and prompting precise fixes. The judgment is always human.
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VALIDATION & REFLECTION -->
+  <section class="body3 py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">VALIDATION & REFLECTION</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-between mt-4">
+
+        <div class="col-11 col-sm-12 col-lg-6 col-xl-6">
+
+          <h1 class="type_case_head text-uppercase">Usability testing results</h1>
+          <p class="text-justify">
+            Usability testing was conducted with actual Kaiser members across a range of insurance literacy levels. Results showed measurably improved comprehension over the existing claims experience. Members understood what they owed, why, and what to do next at significantly higher rates than with the prior design. The gap between high-literacy and low-literacy members narrowed substantially — which was the goal. The design was not doing its job if it only worked for members who already understood insurance.
+          </p>
+
+          <h1 class="type_case_head text-uppercase">Reflection</h1>
+          <p class="text-justify">
+            This project reinforced something I carry into every healthcare and enterprise design engagement: the interface is not neutral. A claims screen that shows accurate data but explains nothing is not a neutral experience — it is an experience that works for some users and fails others along predictable lines. Designing for comprehension, not just accuracy, is an ethical position as much as a design one.
+          </p>
+          <p class="text-justify">
+            The work also sharpened my instinct for emotional context in functional design. A billing interface is not just a transaction tool. It arrives in people's lives during moments of physical vulnerability and financial stress. The plain-language cost explanation, the deductible phase tracker, the appeal guidance on denied claims — these are not decorative. They are the design doing its most important work.
+          </p>
+          <p class="text-justify">
+            Rebuilding this in 2026 added a different kind of reflection. The design thinking held up. The original decisions — badge-first scanning, overlay over navigation, plain language throughout — were sound. What changed was the execution and its reach. Previously, I would hand off this work as static screens linked together in a prototype — useful for communicating intent, but limited in what it could demonstrate. Today, I can build a working prototype with AI tools like Claude Code that functions as a real application: the overlays open, the data populates, the views toggle, the layout responds to the screen. That's more useful for engineering teams who need to understand interaction behavior before building, for product and business stakeholders who need to experience the product rather than imagine it, and for me as a designer to understand how my decisions actually function and how my audience will move through them. The gap between what I design and what I can put in someone's hands has closed considerably.
+          </p>
+
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5 col-xl-5">
+          <a data-toggle="modal" href="#modal_kaiser_view_overlay1">
+            <img src="kaiser/kp-view-overlay1.png" class="image c_img mt-4" alt="Claim detail — final state" />
+          </a>
+          <div class="small slate_light mt-2">
+            The deductible progress component — a unified visualization of plan phase and progress that replaced two conflicting displays in the original design.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Featured Case Studies -->
+  <div id="kaiser_cases"><a name="kaiser_cases"></a></div>
+
+  <div class="container">
+    <section class="py-5">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">FEATURED UX CASE STUDIES</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center text-center mb-5 pb-5">
+
+        <a class="a_two" href="vdbp.html">
+          <div class="col-10 col-sm-10 col-md-4 mb-5 c_link">
+            <img src="vdbp/visa_logo.svg" style="width:50%;" class="svg_cntr my-4" />
+            <h1 class="type_case_title">VDBP</h1>
+            <p>Visa Digital Benefits Platform — rules-based configuration UX for issuer card benefits and packages at scale.</p>
+            <img src="vdbp/vdbp_small.png" style="width:90%; border-radius:6px;" class="my-4"/><br /><br />
+            <a href="case_vdbp.html"><button class="btn_case">VDBP CASE STUDY</button></a>
+          </div>
+        </a>
+
+        <a class="a_two" href="vgih.html">
+          <div class="col-10 col-sm-10 col-md-4 mb-5 c_link">
+            <img src="vgih/vgih_logo.svg" style="width:50%;" class="svg_cntr my-4" />
+            <h1 class="type_case_title">VISA DASHBOARD</h1>
+            <p>The Visa Global Insights Hub — real-time economic intelligence for government and enterprise policy makers.</p>
+            <img src="vgih/vgih_small.png" style="width:90%; border-radius:6px;" class="my-4"/><br /><br />
+            <a href="vgih.html"><button class="btn_case">DASHBOARD CASE STUDY</button></a>
+          </div>
+        </a>
+
+  <a class="a_two" href="case_journey.html"><div class="col-10 col-sm-10 col-md-4 mb-5 c_link">
+    <img src="images/assets/case_logo_journey.svg" style="width:50%;" class="svg_cntr my-4" />
+    <h1 class="type_case_title">JOURNEY</h1>
+    <p>
+      A mindfulness app for helping you to keep track of your own life's journey, anywhere, at your own pace.</p>
+      <img src="images/case/home_journey.png" style="width:90%;" class="my-4"/><br /><br />
+      <a href="case_journey.html"><button class="btn_case">JOURNEY CASE STUDY</button></a>
+  </div></a>
+
+      </div>
+    </section>
+  </div>
+
+  <!-- Contact -->
+  <div id="kaiser_footer"><a name="kaiser_footer"></a></div>
+
+  <section class="body4 py-5">
+    <div class="container">
+
+      <div class="section_rule_cont"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">DROP ME A LINE.</div>
+        </div>
+      </div>
+
+      <div class="row">
+
+        <div class="col-12 col-md-9 col-lg-5">
+          <h1 class="type_foot_title">LET'S BE IN TOUCH:</h1><br />
+
+          <form action="mail.php" method="POST">
+            <input type="text" name="name" class="field" placeholder="&nbsp;&nbsp;YOUR NAME" required /><br />
+            <input type="text" name="email" class="field" placeholder="&nbsp;&nbsp;EMAIL ADDRESS" required /><br />
+            <select name="dropdown" size="1" class="dropdown">
+              <option value="No Dropdown Selection"><span class="smlr">REASON FOR CONTACT</span></option>
+              <option value="I'm a fan of your work">I'm a fan of your work</option>
+              <option value="Resume Request">Resume request</option>
+              <option value="Let's talk about a job">Let's talk about a job</option>
+              <option value="I'd like to collaborate with you">I'd like to collaborate with you</option>
+              <option value="Something else">Something else</option>
+            </select><br />
+            <textarea name="message" class="field" placeholder="&nbsp;&nbsp;YOUR MESSAGE" required></textarea><br />
+            <input type="submit" value="SEND" class="btn_foot">
+          </form>
+        </div>
+
+        <div class="col-12 col-md-3 col-lg-2">
+          <h1 class="type_foot_title">LET'S BE SOCIAL:</h1><br />
+          <p class="social_links">
+          <div class="row" style="margin-top: -3em;">
+
+            <div class="col-3 col-md-12 mb-1 s_link">
+              <a href="https://www.linkedin.com/in/joseph-hren" target="_blank">
+                <img src="images/assets/icons/linkedin.png" /> &nbsp;&nbsp;LinkedIn
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://angel.co/joseph-r-hren" target="_blank">
+                <img src="images/assets/icons/angellist.png" /> &nbsp;&nbsp;AngelList
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://dribbble.com/horseradish" target="_blank">
+                <img src="images/assets/icons/dribbble.png" /> &nbsp;&nbsp;Dribbble
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://twitter.com/horseradish13" target="_blank">
+                <img src="images/assets/icons/twitter.png" /> &nbsp;&nbsp;Twitter
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://www.pinterest.com/horseradish13/boards/" target="_blank">
+                <img src="images/assets/icons/pinterest.png" /> &nbsp;&nbsp;Pinterest
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://medium.com/@josephhorseradishhren" target="_blank">
+                <img src="images/assets/icons/medium.png" /> &nbsp;&nbsp;Medium
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://www.behance.net/horseradish" target="_blank">
+                <img src="images/assets/icons/behance.png" /> &nbsp;&nbsp;Behance
+              </a>
+            </div>
+
+          </div>
+          </p>
+        </div>
+
+        <div class="col-12 col-md-12 col-lg-5 text-center">
+          <h1 class="type_foot_title">JOSEPH IS BASED IN OAKLAND, CALIFORNIA:</h1>
+          <a target="_blank" href="https://brokeassstuart.com/blog/2015/09/01/10-reasons-why-oakland-beats-san-francisco/">
+            <img src="images/assets/map_oakland.jpg" class="map" />
+          </a>
+        </div>
+
+        <div class="col-12">
+          <footer>
+            <p class="small align-self-end footer">
+              &copy; Copyright 2026 by Joseph R. Hren. Designed & Built using Bootstrap 4, JavaScript, and Claude Code.
+            </p>
+          </footer>
+        </div>
+
+      </div><!-- end row -->
+    </div>
+  </section>
+
+
+  <!-- MODALS -->
+
+  <div id="modal_kaiser_before" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Existing Claims Experience</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/claims-before.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_view_card" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Claims Summary — Card View</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-view-card.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_view_detail" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Claims Card — Detail View</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-view-detail.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_view_list" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Claims Summary — List View</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-view-list.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_view_mobile" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Claims Summary — Mobile View</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-view-mobile.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_view_mobile_overlay" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Claim Detail — Mobile Overlay</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-view-mobile-overlay.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_view_overlay1" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Claim Detail — Approved with Balance Due</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-view-overlay1.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_view_overlay2" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Claim Detail — Denied Claim</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-view-overlay2.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_figma_badge" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Figma Component System — Badges</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-figma-component-badge.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_figma_card" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Figma Component System — Cards</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-figma-component-card.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_figma_overlay" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Figma Component System — Overlay</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-figma-component-overlay.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_figma_screens" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Kaiser: Figma — All Screens</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-figma-screens.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_cc_claudemd" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Claude Code: Reading the CLAUDE.md Briefing File</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-claude-mdfile.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_cc_figma" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Claude Code: Reading the Figma Design File via MCP</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-claude-figmamcp.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_kaiser_cc_fixes" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">Claude Code: Targeted Corrections Directed by the Designer</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="kaiser/kp-claude-fixes.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+
+  <!-- JS -->
+  <script src="js/jquery.slim.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+  <script type="text/javascript">
+    jQuery('.scroll').click(function(e){
+      var jump = $(this).attr('href');
+      var new_position = $(jump).offset();
+      $('html, body').stop().animate({ scrollTop: new_position.top }, 900);
+      e.preventDefault();
+    });
+  </script>
+
+</body>
+</html>

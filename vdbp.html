@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="keywords" content="visa digital benefits platform, vdbp, benefits, packages, configuration design, rules, admin, enterprise, ux, product design, hren, joseph, joseph r hren, joseph hren" >
+  <meta name="description" content="Case study: Visa Digital Benefits Platform (VDBP) — rules-based configuration UX for issuer benefits and packages." />
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/jrhren.css">
+  <link rel="stylesheet" href="css/case.css">
+  <title>VDBP Case Study :: Joseph R. Hren :: Design</title>
+
+  <style>
+    .case_spacer_lg { height: 64px; }
+    .case_spacer_md { height: 40px; }
+    .case_spacer_sm { height: 24px; }
+
+    .hero_img { width: 100%; height: auto; max-height: 420px; object-fit: cover; }
+    @media (max-width: 991px) { .hero_img { max-height: 320px; } }
+    @media (max-width: 575px) { .hero_img { max-height: 220px; } }
+
+    img.image, img.c_img { display:block; width:100%; height:auto; }
+
+    .type_main_title { margin-top: 2.75rem; margin-bottom: 2.25rem; }
+  </style>
+</head>
+
+<body>
+
+  <section> <!-- MENU -->
+    <nav class="navbar navbar-expand-md fixed-top menu reg2">
+      <div class="container">
+
+        <a class="navbar-brand nav-item nav-link home_logo" href="index.html#home_top">
+          <div style="width:42px; position: relative;float:left;">
+            <img src="images/assets/menu_logo.png" style="margin-bottom:-16px;margin-top:-13px;margin-left:-6px;width:132%" />
+          </div>
+          <div class="small slate_light" style="letter-spacing:.07em;position: relative;float:left;padding-top:4px;padding-left:14px;">JOSEPH R. HREN</div>
+        </a>
+
+        <button class="navbar-toggler navbar-dark btn btn-outline-secondary slate" type="button" data-toggle="collapse" data-target="#hamburger">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse navbar-dark" id="hamburger">
+          <div class="navbar-nav ml-auto">
+            <a href="#vdbp_cases" class="nav-item nav-link active scroll">UX CASE STUDIES</a>
+            <a href="index.html#home_portfolio" class="nav-item nav-link scroll">VISUAL DESIGN</a>
+            <a href="index.html#home_about" class="nav-item nav-link scroll">ABOUT</a>
+            <a href="#vdbp_footer" class="nav-item nav-link scroll">CONTACT</a>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </section> <!-- END MENU -->
+
+  <!-- HERO -->
+  <section id="asif_hero"><a name="asif_hero"></a>
+    <div class="container">
+
+      <div class="row align-items-center" style="height:100vh;">
+        <div class="col">
+          <div class="row justify-content-center text-center">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-11 col-xl-10">
+              <img src="vdbp/visa_brand.png" class="journey_top_logo fade1" />
+            </div>
+            <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 height:500px">
+              <img src="vdbp/visa_vdbp_ben_02_overlay.png" class="image fade2 shadow2"/>
+            </div><div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6">
+              <img src="vdbp/visa_vdbp_p-hero.png" class="image fade2 shadow2"/>
+            </div>
+
+            <h1 class="type_case_hero2">VISA DIGITAL BENEFITS PLATFORM • SYSTEM DESIGN FOR CONFIGURATION OF CARD BENEFITS</h1>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="text-center fade3" style="margin-top:-74px;">
+          <a href="#ablution_intro" class="scroll">
+            <img src="images/assets/hero_arrow.svg" style="width:80%" class="svg_cntr arrow2"/>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <div id="vdbp_intro"><a name="vdbp_intro"></a></div>
+
+  <section class="body3 py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">VDBP CASE STUDY</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-around mb-5 pb-5">
+
+        <div class="col-11 col-sm-12 col-md-5 col-lg-4">
+
+          <a data-toggle="modal" href="#modal_vdbp_ben_menu">
+            <img src="vdbp/visa_vdbp_ben_00_menu.png" class="image mt-4 c_img" alt="Benefits menu" />
+          </a>
+
+          <a data-toggle="modal" href="#modal_vdbp_pack_overlay">
+            <img src="vdbp/visa_vdbp_pack_01_overlay.png" class="image mt-4 c_img" alt="Packages overlay" />
+          </a>
+
+        </div>
+
+        <div class="col-11 col-sm-12 col-md-7 col-lg-8">
+
+
+          <h1 class="type_case_head">PROJECT BRIEF</h1>
+          <p class="text-justify">
+            Visa Digital Benefits Platform (VDBP) is an internal enterprise tool used by issuing banks and Visa administrators to configure cardholder benefits and packages at scale. When I joined the project, the system had a foundational problem: no organizational structure. Every variation of a benefit—different region, different card tier, different coverage limit—required creating an entirely new benefit record from scratch. Over time, the benefits library had become an unnavigable pile. Teams at issuing banks like Bradesco were slowing down, making errors, and losing confidence in the system.
+          </p>
+          <p class="text-justify">
+            My role was to design a way out of that.
+          </p>
+
+          <h1 class="type_case_head">WHY THIS PROJECT MATTERS</h1>
+          <p class="text-justify">
+            Benefits configuration sits at the intersection of policy, money, and operational risk. A misconfigured benefit isn't an abstract UX failure—it can break cardholder entitlements across an entire region. That reality shaped every design decision: the goal wasn't just to make the system easier to use, it was to make it harder to break.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- THE SYSTEM: MANY-TO-MANY COMPLEXITY -->
+  <section class="body2 py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">THE SYSTEM: MANY-TO-MANY COMPLEXITY</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-between mt-4">
+
+        <div class="col-11 col-sm-12 col-lg-6 col-xl-6">
+
+          <p class="text-justify">
+            Before designing anything, I had to understand what I was actually designing for. VDBP is a many-to-many system: a single benefit can belong to multiple packages; a single package can contain dozens of benefits; a card product can carry multiple packages; and each of those relationships carries its own rules, states, and constraints. Change one thing in the right place, and it cascades correctly. Change it in the wrong place, and it quietly breaks something three levels away.
+          </p>
+          <p class="text-justify">
+            To get my head around this—and to give myself a framework that could hold up as the system grew—I organized everything into three categories: <strong>Objects</strong>, <strong>Attributes</strong>, and <strong>Actions</strong>.
+          </p>
+
+          <h1 class="type_case_head text-uppercase">Objects</h1>
+          <p class="text-justify">
+            Objects are the primary entities in the system: benefits, packages, tiers, card types, and the eligibility rules that govern them. Each is a discrete thing that can be created, configured, and related to other things.
+          </p>
+
+          <h1 class="type_case_head text-uppercase">Attributes</h1>
+          <p class="text-justify">
+            Attributes are the properties that define an object: a benefit's coverage limit, geographic scope, currency, time period, approval state. But here's where it gets interesting—objects frequently become attributes of other objects. A benefit, itself a complex object with its own properties, becomes an attribute of a package. A card tier, which has its own rules and constraints, becomes an attribute of a benefit. The system is nested, and the nesting goes deep.
+          </p>
+
+          <h1 class="type_case_head text-uppercase">Actions</h1>
+          <p class="text-justify">
+            Actions are what users do: create, edit, add, approve, reject, publish, expire. But actions don't just happen and disappear—they leave state behind. An approval action transforms the approval state attribute of a benefit. A rejection creates an audit trail that becomes part of the object's history. Actions crystallize into attributes.
+          </p>
+
+          <p class="text-justify">
+            This framework wasn't just conceptual. It directly shaped how I organized the interface: what belongs in a menu view versus an overlay versus a detail page, what needs to be visible at a glance versus discoverable on demand, and where the guardrails needed to live.
+          </p>
+
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5 col-xl-5">
+
+          <a data-toggle="modal" href="#modal_vdbp_diag_old">
+            <img src="vdbp/visa_vdbp_00_diag1.png" class="image c_img mt-4" alt="How it worked previously diagram" />
+          </a>
+
+          <a data-toggle="modal" href="#modal_vdbp_diag_new">
+            <img src="vdbp/visa_vdbp_00_diag2.png" class="image c_img mt-4" alt="New model diagram" />
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- THE MODEL SHIFT -->
+  <section class="body3 py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">THE MODEL SHIFT</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-between mt-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+
+          <h1 class="type_case_head text-uppercase">From duplication to structure</h1>
+          <p class="text-justify">
+            The parent-child model was the project's founding premise—it existed before I was assigned to it. What I had to do was make it real in the interface, and solve every edge case that came with it.
+          </p>
+          <p class="text-justify">
+            The core idea: instead of creating a new benefit for every regional or tier-based variation, admins define a base benefit once. Child benefits inherit the parent's attributes automatically—coverage rules, eligibility logic, geographic constraints—and can selectively override only what needs to change. A grandchild benefit inherits from its parent, which inherited from its grandparent. The hierarchy is live, not copied.
+          </p>
+          <p class="text-justify">
+            This is where the Objects/Attributes/Actions framework became essential. Inheritance means that an attribute set on a parent object propagates silently down the tree. The interface had to make that propagation visible and trustworthy—users needed to know which attributes they owned and which they had inherited, and what the downstream consequences of changing either would be.
+          </p>
+          <p class="text-justify">
+            The risk was real: build the extension model wrong, and existing packages break. Cardholders lose benefits they're entitled to. Banks file complaints. We had to design the system so that extensions could only modify what was safe to modify—certain attributes were editable, others were locked at the parent level—and so that adding or removing a child benefit couldn't silently invalidate the package it belonged to.
+          </p>
+          <p class="text-justify">
+            That meant designing explicit guardrails, clear inheritance indicators, and conflict messaging that told admins exactly why something was blocked and what to do about it. Not every edge case was glamorous work. Most of it was grinding through scenarios until we were confident nothing could fall through.
+          </p>
+
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+
+          <a data-toggle="modal" href="#modal_vdbp_ben_badge">
+            <img src="vdbp/visa_vdbp_ben_01_badge.png" class="image c_img mt-4" alt="Status badge key" />
+          </a>
+
+          <div class="small slate_light mt-2">
+            Status badges make approval state scannable and reduce operational ambiguity.
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BUSINESS NEED & SUCCESS -->
+  <section class="py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">BUSINESS NEED & SUCCESS CRITERIA</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-between mt-4">
+
+        <div class="col-11 col-sm-12 col-lg-6 col-xl-6">
+
+          <h1 class="type_case_head text-uppercase">The business problem</h1>
+          <p class="text-justify">
+            The old model had no inheritance, no hierarchy, no shortcuts. If a benefit needed to work slightly differently for Brazilian cardholders versus Mexican ones, an admin created two separate benefit records—full stop. Multiply that across dozens of banks, hundreds of card products, and thousands of regional variations, and you get a library that nobody can navigate and everyone is afraid to touch.
+          </p>
+          <p class="text-justify">
+            The costs were real: duplicated work, slower approvals, and a growing risk that nobody knew which benefit record was the authoritative one.
+          </p>
+
+          <h1 class="type_case_head text-uppercase">What "success" meant</h1>
+          <p class="text-justify">
+            We aligned on five outcomes:
+          </p>
+          <ol>
+            <li>Eliminate duplication without sacrificing regional flexibility</li>
+            <li>Make relationships between benefits explicit and navigable</li>
+            <li>Surface approval states clearly so admins could act fast and with confidence</li>
+            <li>Prevent invalid configurations before they could propagate downstream</li>
+            <li>Keep the interface comprehensible as the system grew more complex</li>
+          </ol>
+
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5 col-xl-5">
+
+          <a data-toggle="modal" href="#modal_vdbp_ben_menu">
+            <img src="vdbp/visa_vdbp_ben_00_menu.png" class="image c_img mt-4" alt="Benefits menu with hierarchy and status" />
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KEY DESIGN INTERVENTIONS -->
+  <section class="body2 py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">KEY DESIGN INTERVENTIONS</div>
+        </div>
+      </div>
+
+      <!-- 1) Menus -->
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">1) Decision-ready menus</h1>
+          <p class="text-justify">
+            The benefits and packages menus had to do real work. At Bradesco and other issuing banks, admins were processing approvals at volume—they needed to scan a list and know immediately what required attention, what was safe to publish, and what was stuck.
+          </p>
+          <p class="text-justify">
+            I added hierarchy and approval state as first-class information in the menu view. Base benefits and extensions are visually distinct. Status badges—Saved Draft, Pending Approval, Published, Expired, Rejected—are scannable at a glance. In Objects/Attributes/Actions terms: the menu surfaces the most decision-critical attributes of each object, so the action an admin needs to take is immediately obvious.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_vdbp_ben_menu">
+            <img src="vdbp/visa_vdbp_ben_00_menu.png" class="image c_img mt-4" alt="Benefits menu with hierarchy/status" />
+          </a>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <!-- 2) Overlays -->
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">2) Quick-view overlays</h1>
+          <p class="text-justify">
+            This was one of my ideas, and it became one of the most-cited improvements in user feedback.
+          </p>
+          <p class="text-justify">
+            Previously, reviewing a benefit or package meant opening the full detail page, locating the relevant data, making a judgment, then navigating back. For teams processing dozens of approvals, that context-switching added up fast.
+          </p>
+          <p class="text-justify">
+            The overlay pattern lets an admin see everything needed to make an approval decision—status, history, relationship hierarchy, key attributes—without leaving the menu. The action is available exactly where the object is being evaluated. Approve, reject, or flag for edit, all in place. Users reported that this alone sped up the approval workflow by 15–20%. At the volume Bradesco operates, that's meaningful.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_vdbp_ben_overlay">
+            <img src="vdbp/visa_vdbp_ben_02_overlay.png" class="image c_img mt-4" alt="Benefits overlay" />
+          </a>
+          <a data-toggle="modal" href="#modal_vdbp_pack_overlay">
+            <img src="vdbp/visa_vdbp_pack_01_overlay.png" class="image c_img mt-4" alt="Packages overlay" />
+          </a>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <!-- 3) Sidebar -->
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">3) A persistent sidebar as the mental map</h1>
+          <p class="text-justify">
+            In a many-to-many system with parent-child relationships, package inheritance, and approval states all operating simultaneously, it's easy to lose your bearings inside a detail view. The sidebar was my solution to that.
+          </p>
+          <p class="text-justify">
+            On benefit detail pages, the sidebar shows where you are in the object hierarchy—base or extension, which parent it belongs to, which packages include it. On package pages, it surfaces tier-level summaries and breaks down cost and responsibility between Visa and the issuer. It answers the question every admin needs answered before touching anything: "What is this object, what does it belong to, and what inherits from it?"
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_vdbp_ben_detail">
+            <img src="vdbp/visa_vdbp_ben_03_detail.png" class="image c_img mt-4" alt="Benefit detail with sidebar" />
+          </a>
+          <a data-toggle="modal" href="#modal_vdbp_pack_detail">
+            <img src="vdbp/visa_vdbp_pack_00_detail.png" class="image c_img mt-4" alt="Package detail with sidebar" />
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONFIGURATION DEPTH -->
+  <section class="body3 py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">CONFIGURATION DEPTH & STATES</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">Tiers, qualification, and rule complexity</h1>
+          <p class="text-justify">
+            Benefits are governed by layered rules: eligibility tiers, coverage limits, currencies, time periods, regional constraints. Each of these is an attribute of the benefit object—and each can be inherited, overridden, or locked depending on where the benefit sits in the hierarchy. The design had to support that depth without making simple tasks feel complicated—and without giving admins enough rope to hang themselves.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_vdbp_ben_tiers">
+            <img src="vdbp/visa_vdbp_ben_04_tiers.png" class="image c_img mt-4" alt="Tiers and qualification" />
+          </a>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">Language support and attachments</h1>
+          <p class="text-justify">
+            Benefits needed to support multiple markets and supporting documentation. Additional language support and attachments were designed as first-class sections so admins could manage localized content and required documents without losing context.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_vdbp_ben_lang">
+            <img src="vdbp/visa_vdbp_ben_05_lang.png" class="image c_img mt-4" alt="Additional language support and attachments" />
+          </a>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">States and error handling</h1>
+          <p class="text-justify">
+            Unhappy paths mattered as much as happy ones. Partial completion, missing documents, validation failures—enterprise workflows hit all of these. The UI needed to surface what went wrong and what to do next, clearly and without drama, so admins could resolve issues without losing their place or their nerve.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_vdbp_ben_error">
+            <img src="vdbp/visa_vdbp_ben_06_error1.png" class="image c_img mt-4" alt="Error overlay example" />
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="py-5">
+    <div class="container">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">PACKAGES: GOVERNANCE & INHERITANCE</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">Benefit inheritance and cascading display</h1>
+          <p class="text-justify">
+            Packages are where benefits become "real" for cardholders—and where the many-to-many complexity becomes most acute. A package is itself an object, but it's also a container for benefit objects, each of which carries its own attribute set, inheritance chain, and approval state. The UI needed to show not only which benefits were included, but how they were inherited or cascaded from parent packages, and how optional bundles and cardholder choices affected the final structure.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_vdbp_pack_detail2">
+            <img src="vdbp/visa_vdbp_pack_02_detail2.png" class="image c_img mt-4" alt="Package detail - inherited benefits" />
+          </a>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">Preventing conflicts when adding benefits</h1>
+          <p class="text-justify">
+            Adding benefits isn't just selecting from a list. The system enforces rules to prevent conflicts—a child benefit can't be added if its parent is already included, because the child's attributes would be redundant or contradictory. These constraints were made visible in-context so users understand why something is blocked and exactly how to proceed, rather than hitting a wall with no explanation.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_vdbp_pack_add">
+            <img src="vdbp/visa_vdbp_pack_04_add.png" class="image c_img mt-4" alt="Add Benefits modal with conflict messaging" />
+          </a>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <div class="row justify-content-between my-4 pb-4">
+
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">Operational tooling: renewal email settings</h1>
+          <p class="text-justify">
+            As VDBP matured, operational features were added to support real-world maintenance. Renewal reminders and email settings are one example: the product needed to handle time-based states and notifications without forcing admins out of their workflow.
+          </p>
+        </div>
+
+        <div class="col-11 col-sm-12 col-lg-5">
+          <a data-toggle="modal" href="#modal_vdbp_pack_emails">
+            <img src="vdbp/visa_vdbp_pack_03_emails.png" class="image c_img mt-4" alt="Renewal email settings modal" />
+          </a>
+        </div>
+
+      </div>
+
+      <div class="case_spacer_md"></div>
+
+      <div class="row justify-content-between my-4 pb-2">
+        <div class="col-11 col-sm-12 col-lg-6">
+          <h1 class="type_case_head text-uppercase">What I'm proud of</h1>
+          <p class="text-justify">
+            The system got significantly more complex during the project—more tiers, more states, more edge cases—and the interface absorbed that complexity without becoming brittle. The Objects/Attributes/Actions framework held up. The guardrails held. The overlays worked. The sidebar kept people oriented when the underlying model was genuinely hard to reason about.
+          </p>
+          <p class="text-justify">
+            Most of all: we didn't break anything. In a system where a bad configuration can affect real cardholders at a major bank, that's not a small thing.
+          </p>
+          <h1 class="type_case_head text-uppercase">What I'd improve next</h1>
+          <p class="text-justify">
+            Before an admin publishes a change that cascades through packages and assignments, they should be able to see exactly what will be affected. A clear "what will change?" preview—before committing, not after—would make an already-safe system feel trustworthy in a way that's immediately legible. That's the next layer I'd go after.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Featured Case Studies -->
+  <div id="vdbp_cases"><a name="vdbp_cases"></a></div>
+
+  <div class="container">
+    <section class="py-5">
+
+      <div class="section_rule"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">FEATURED UX CASE STUDIES</div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center text-center mb-5 pb-5">
+
+        <a class="a_two" href="case_ablution.html">
+          <div class="ccol-10 col-sm-10 col-md-4 mb-5 c_link">
+            <img src="images/assets/case_logo_ablution.svg" style="width:50%;" class="svg_cntr my-4" />
+            <h1 class="type_case_title">ABLUTION</h1>
+            <p>Machine-learning, data cataloguing software to share, locate, analyze, and understand all your data.</p>
+            <img src="images/case/home_ablution.png" style="width:90%; border-radius:6px;" class="my-4"/><br /><br />
+            <a href="case_ablution.html"><button class="btn_case">ABLUTION CASE STUDY</button></a>
+          </div>
+        </a>
+
+        <a class="a_two" href="vgih.html">
+          <div class="col-10 col-sm-10 col-md-4 mb-5 c_link">
+            <img src="vgih/vgih_logo.svg" style="width:50%;" class="svg_cntr my-4" />
+            <h1 class="type_case_title">VISA DASHBOARD</h1>
+            <p>The Visa Government Insights Dashboard, a real-time economic view for government and non-government policy makers.</p>
+            <img src="vgih/vgih_small.png" style="width:90%; border-radius:6px;" class="my-4"/><br /><br />
+            <a href="vgih.html"><button class="btn_case">DASHBOARD CASE STUDY</button></a>
+          </div>
+        </a>
+
+<a class="a_two" href="case_kaiser.html">
+  <div class="col-10 col-sm-10 col-md-4 col-lg-4 col-xl-4 mb-5 c_link">
+    <img src="kaiser/case_kaiser_logo.svg" style="width:50%;" class="svg_cntr my-4" />
+    <h1 class="type_case_title">KAISER MEDICAL</h1>
+    <p >
+      Streamlining the Kaiser Permanente medical claims experience to make billing more comprehensible.</p>
+      <img src="kaiser/kaiser_small.jpg" style="width:90%; border-radius:6px;" class="my-4"/><br /><br />
+      <a href="case_kaiser.html"><button class="btn_case">FULL KAISER CASE STUDY</button></a>
+  </div></a>
+
+      </div>
+    </section>
+  </div>
+
+  <!-- Contact -->
+  <div id="vdbp_footer"><a name="vdbp_footer"></a></div>
+
+  <section class="body4 py-5">
+    <div class="container">
+
+      <div class="section_rule_cont"></div>
+      <div class="row justify-content-center py-4">
+        <div class="col text-center">
+          <div class="pb-4 type_main_title">DROP ME A LINE.</div>
+        </div>
+      </div>
+
+      <div class="row">
+
+        <div class="col-12 col-md-9 col-lg-5">
+          <h1 class="type_foot_title">LET'S BE IN TOUCH:</h1><br />
+
+          <form action="mail.php" method="POST">
+            <input type="text" name="name" class="field" placeholder="&nbsp;&nbsp;YOUR NAME" required /><br />
+            <input type="text" name="email" class="field" placeholder="&nbsp;&nbsp;EMAIL ADDRESS" required /><br />
+            <select name="dropdown" size="1" class="dropdown">
+              <option value="No Dropdown Selection"><span class="smlr">REASON FOR CONTACT</span></option>
+              <option value="I'm a fan of your work">I'm a fan of your work</option>
+              <option value="Resume Request">Resume request</option>
+              <option value="Let's talk about a job">Let's talk about a job</option>
+              <option value="I'd like to collaborate with you">I'd like to collaborate with you</option>
+              <option value="Something else">Something else</option>
+              PICK ONE 2
+            </select><br />
+            <textarea name="message" class="field" placeholder="&nbsp;&nbsp;YOUR MESSAGE" required></textarea><br />
+            <input type="submit" value="SEND" class="btn_foot">
+          </form>
+        </div>
+
+        <div class="col-12 col-md-3 col-lg-2">
+          <h1 class="type_foot_title">LET'S BE SOCIAL:</h1><br />
+          <p class="social_links">
+          <div class="row" style="margin-top: -3em;">
+
+            <div class="col-3 col-md-12 mb-1 s_link">
+              <a href="https://www.linkedin.com/in/joseph-hren" target="_blank">
+                <img src="images/assets/icons/linkedin.png" /> &nbsp;&nbsp;LinkedIn
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://angel.co/joseph-r-hren" target="_blank">
+                <img src="images/assets/icons/angellist.png" /> &nbsp;&nbsp;AngelList
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://dribbble.com/horseradish" target="_blank">
+                <img src="images/assets/icons/dribbble.png" /> &nbsp;&nbsp;Dribbble
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://twitter.com/horseradish13" target="_blank">
+                <img src="images/assets/icons/twitter.png" /> &nbsp;&nbsp;Twitter
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://www.pinterest.com/horseradish13/boards/" target="_blank">
+                <img src="images/assets/icons/pinterest.png" /> &nbsp;&nbsp;Pinterest
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://medium.com/@josephhorseradishhren" target="_blank">
+                <img src="images/assets/icons/medium.png" /> &nbsp;&nbsp;Medium
+              </a>
+            </div>
+
+            <div class="col-3 col-md-12 my-1 s_link">
+              <a href="https://www.behance.net/horseradish" target="_blank">
+                <img src="images/assets/icons/behance.png" /> &nbsp;&nbsp;Behance
+              </a>
+            </div>
+
+          </div>
+          </p>
+        </div>
+
+        <div class="col-12 col-md-12 col-lg-5 text-center">
+          <h1 class="type_foot_title">JOSEPH IS BASED IN OAKLAND, CALIFORNIA:</h1>
+          <a target="_blank" href="https://brokeassstuart.com/blog/2015/09/01/10-reasons-why-oakland-beats-san-francisco/">
+            <img src="images/assets/map_oakland.jpg" class="map" />
+          </a>
+        </div>
+
+        <div class="col-12">
+          <footer>
+            <p class="small align-self-end footer">
+              &copy; Copyright 2018 by Joseph R. Hren. Designed & Built in Atom using Bootstrap 4, JavaScript, and PHP.
+            </p>
+          </footer>
+        </div>
+
+      </div><!-- end row -->
+    </div>
+  </section>
+
+
+  <!-- MODALS -->
+
+  <!-- Benefits -->
+  <div id="modal_vdbp_ben_menu" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Benefits Menu</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_ben_00_menu.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_ben_badge" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Status Badge Key</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_ben_01_badge.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_ben_overlay" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Benefit Quick View Overlay</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_ben_02_overlay.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_ben_detail" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Benefit Detail View</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_ben_03_detail.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_ben_tiers" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Tiers & Qualification</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_ben_04_tiers.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_ben_lang" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Language Support & Attachments</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_ben_05_lang.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_ben_error" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Error State</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_ben_06_error1.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <!-- Packages -->
+  <div id="modal_vdbp_pack_detail" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Package Detail View</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_pack_00_detail.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_pack_overlay" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Package Quick View Overlay</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_pack_01_overlay.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_pack_detail2" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Package Inheritance Detail</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_pack_02_detail2.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_pack_emails" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Renewal Email Settings</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_pack_03_emails.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_pack_add" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Add Benefits (Conflict Messaging)</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_pack_04_add.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <!-- Diagrams -->
+  <div id="modal_vdbp_diag_old" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: Previous Model</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_00_diag1.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <div id="modal_vdbp_diag_new" class="modal fade"><div class="modal-dialog modal-lg"><div class="modal-content">
+    <div class="modal-header"><div class="modal-title"><h4 class="font-weight-bold">VDBP: New Model</h4></div>
+      <button type="button" class="btn btn-small btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+    <div class="modal-body"><img src="vdbp/visa_vdbp_00_diag2.png" class="port_work2"/></div>
+    <div class="modal-footer"><a style="cursor:pointer;" data-dismiss="modal" class="small">CLOSE &nbsp;</a>
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-dismiss="modal">x</button>
+    </div>
+  </div></div></div>
+
+  <!-- JS -->
+  <script src="js/jquery.slim.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+  <script type="text/javascript">
+    jQuery('.scroll').click(function(e){
+      var jump = $(this).attr('href');
+      var new_position = $(jump).offset();
+      $('html, body').stop().animate({ scrollTop: new_position.top }, 900);
+      e.preventDefault();
+    });
+  </script>
+
+</body>
+</html>
